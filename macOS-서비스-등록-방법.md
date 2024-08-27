@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/9eec67cd-367e-4cbf-adae-54b7cee5ad53
+
 macOS 서비스를 등록하여 다른 앱 사용 중 선택한 텍스트를 바로 검사할 수 있습니다.
 
 ### 앱 설정에서 `macOS 설정 열기` 클릭
